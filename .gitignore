@@ -1,0 +1,20 @@
+# Compiled output
+out/
+bin/
+*.class
+
+# Log files
+*.log
+app.log
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Database config (contains password)
+src/config.properties
